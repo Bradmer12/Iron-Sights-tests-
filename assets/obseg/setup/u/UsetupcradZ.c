@@ -1070,7 +1070,7 @@ u8 ai_7[] = {
     guard_set_argh_rating(0x64)
     guard_flags_set_on(0x00020000)
     guard_flags_set_on(0x00080000)
-    guard_flags_set_on(0x10000000)
+    guard_flags_set_off(0x10000000)
     guard_set_pad_preset(0x9000)
     label(0x03)
     guard_runs_to_pad(0x2823)
@@ -1216,7 +1216,7 @@ u8 ai_18[] = {
     label(0x29)
     goto_first(0x03)
     label(0x2a)
-    guard_flags_set_on(0x10000000)
+    guard_flags_set_off(0x10000000)
     debug_log '<', '-', 'd', 'a', 'm', 'a', 'g', 'e', ' ', 'o', 'f', 'f', '(', 's', 't', 'a', 'n', 'd', ')', '\n', '\0',
     objective_bitfield_set_on(0x00008000)
     random_generate_seed
@@ -1285,7 +1285,7 @@ u8 ai_16[] = {
     label(0x29)
     goto_first(0x03)
     label(0x2a)
-    guard_flags_set_on(0x10000000)
+    guard_flags_set_off(0x10000000)
     debug_log '<', '-', 'd', 'a', 'm', 'a', 'g', 'e', ' ', 'o', 'f', 'f', '(', 'r', 'u', 'n', ')', '\n', '\0',
     objective_bitfield_set_on(0x00008000)
     goto_first(0x03)
