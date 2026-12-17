@@ -2562,7 +2562,8 @@ bool handles_shot_actors(ChrRecord *self, s32 hitpart, coord3d *vector, s32 weap
     self->chrflags |= CHRFLAG_WAS_HIT;
 
     // If the chr is invincible, make them flinch then we're done
-    if (self->chrflags & CHRFLAG_INVINCIBLE)
+    if ((self->chrflags & CHRFLAG_INVINCIBLE)
+    && !(lvlGetCurrentStageToLoad() == LEVELID_CRADLE && self->chrnum == 0))
     {
         chrSetHiddenToRandom(self); //chrFlinchBody
         return FALSE;
@@ -2762,7 +2763,8 @@ s32 chrlvExplosionDamage(ChrRecord *self, coord3d *arg1, f32 damage, s32 arg3)
     }
 
     self->chrflags |= CHRFLAG_WAS_HIT;
-    if (self->chrflags & CHRFLAG_INVINCIBLE)
+    if ((self->chrflags & CHRFLAG_INVINCIBLE)
+    && !(lvlGetCurrentStageToLoad() == LEVELID_CRADLE && self->chrnum == 0))
     {
         return 0;
     }
