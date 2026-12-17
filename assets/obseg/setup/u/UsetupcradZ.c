@@ -1351,7 +1351,7 @@ u8 ai_21[] = {
 };
 u8 ai_15[] = {
     debug_log 'T', 'H', '\n', '\0',
-    guard_flags_set_on(0x10000000)
+    guard_flags_set_off(0x10000000)
     debug_log '<', '-', 'd', 'a', 'm', 'a', 'g', 'e', ' ', 'o', 'f', 'f', '(', 'H', ')', '\n', '\0',
     text_print_top(0x1524)
     music_xtrack_play(0x00, 0x00, 0xff)
